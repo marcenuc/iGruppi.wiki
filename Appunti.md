@@ -6,3 +6,11 @@
 - Nei parziali dell'ordine per utente, serve il totale dei colli per quell'utente.
 - Aggiornare nomi e cognomi degli utenti.
 - Nella pagina di compilazione dell'ordine, il tasto "Salva Ordine" scompare su schermi piccoli.
+
+## Paolo C.
+
+`Ciao, ho notato, creando l'ordine definitivo, alcune mancanze (non so se io non le ho trovate) che andrebbero aggiunte,tipo:`
+
+`Quando l'ordine è chiuso come posso aggiungere qualcun'altro?`
+`Quando creo la lista finale per il controllo, servirebbe fare il copia incolla dell'elenco che c'è in... Riepilogo... parziale per prodotto ma con gia i prezzi indicato, tipo quella che ho mandato adesso io con Wiggio.`
+`In realtà se in  "parziale per prodotto" c'è gia anche il prezzo la "parziale per utente" , almeno sulle uova, non serve, ed è comodo per il referente che non deve stare a reinserire i prezzi totali per ognuno.`
