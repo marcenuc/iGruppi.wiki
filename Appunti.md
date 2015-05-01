@@ -8,6 +8,7 @@
 - Nei parziali dell'ordine per utente, serve il totale dei colli per quell'utente.
 - Aggiornare nomi e cognomi degli utenti.
 - Nella pagina di compilazione dell'ordine, il tasto "Salva Ordine" scompare su schermi piccoli.
+- Nel form di creazione di un ordine, il calendario per l'inserimento di apertura e chiusura ha i giorni della settimana (lun, mar, ...) sbagliati.
 
 ## Paolo C.
 
