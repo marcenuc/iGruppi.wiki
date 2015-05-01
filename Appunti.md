@@ -1,5 +1,7 @@
 # Appunti
 
+- Le note del produttore dovrebbero essere visualizzate nella pagina del produttore
+- Dovrebbe essere possibile aggiungere un link al sito web del produttore
 - Un utente dovrebbe potersi iscrivere a più GAS.
 - Un ordine deve prevedere più consegne come l'ordine uova della Quercia.
 - La prima pagina dovrebbe subito chiedere il login, senza dover cliccare su LOGIN.
