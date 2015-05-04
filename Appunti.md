@@ -10,6 +10,13 @@
 - Nella pagina di compilazione dell'ordine, il tasto "Salva Ordine" scompare su schermi piccoli.
 - Nel form di creazione di un ordine, il calendario per l'inserimento di apertura e chiusura ha i giorni della settimana (lun, mar, ...) sbagliati.
 
+## Marcello Nuccio
+
+- Trovo molto poco intuitivo il campo `moltiplicatore` nella tabella `prodotti`. Io distinguerei due concetti:
+  - il prodotto (esempio "Farina di grano", "Orzo perlato", ...)
+  - il formato (esempio "Confezione da 1Kg", "Sacco da minimo 5Kg", ...)
+
+
 ## Paolo C.
 
 `Ciao, ho notato, creando l'ordine definitivo, alcune mancanze (non so se io non le ho trovate) che andrebbero aggiunte,tipo:`
